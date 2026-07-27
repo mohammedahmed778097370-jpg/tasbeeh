@@ -1,2 +1,0 @@
-# tasbeeh
-Electronic Tasbeeh App
