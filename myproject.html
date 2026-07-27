@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> التسبيح الاكتروني </title>
+    <style >
+        body{
+            margin: 0;
+      padding: 0;
+      height: 100%;
+      background-color: black;
+      display: flex;
+      justify-content: center;
+      align-items: center; 
+        }
+        
+        div{
+        
+      margin-top:50%; 
+     width: 500px;
+    height: 300px;
+     display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      border:3px solid #ff7300;          border-radius: 40px;
+      margin-bottom: 90px;
+     
+    background-image: url("IM.jpg");
+    background-size: cover; 
+
+        }
+        button{ 
+         display: flex;
+       
+     font-size:1px ;
+      
+        border-radius: 30px; 
+        background-color: #ffe715; 
+        margin-top:20% ;
+            padding: 5px;
+        }
+        
+       
+        
+    </style>
+</head>
+<body>
+    
+    <div>
+        
+        <h1 id="koko">  </h1>
+        
+        
+        <button onclick="start()" > ابد التسبيح</button>
+    </div>
+    
+    <script>
+        function  start() {
+         koko=document.getElementById("koko"); 
+         koko.textContent="استعد"
+            koko.style.color="yellow "
+          
+           let count=0;
+         
+     let first=setInterval(()=>{
+          count++;
+             
+             koko.textContent=` سبحان الله ${count}`;
+             koko.style.color="green "
+              if(count>=33){
+              
+                  clearInterval(first)
+                  
+                  count=0
+             
+     let secend=setInterval(()=>{
+          count++;
+             
+             koko.textContent=` الحمدلله ${count}`;
+             koko.style.color="#b900ff "
+              if(count>=33){
+              
+                  clearInterval(secend)
+                  
+                  count=0
+                       
+     let three=setInterval(()=>{
+          count++;
+             
+             koko.textContent=`  الله اكبر ${count}`;
+             koko.style.color="#15f5ff "
+              if(count>=33){
+              
+                  clearInterval(three)
+                  
+                  count=0
+                       
+     let  four=setInterval(()=>{
+          count++;
+             
+             koko.textContent=` لا إله إلا الله وحده لا شريك له، له الملك وله الحمد وهو على كل شيء قدير”
+ ${count}`;
+ 
+             koko.style.color="#ff001f"
+             koko.style.fontSize = "13px";
+              if(count>=1){
+              
+                  clearInterval(four)
+                  
+                  count=0
+                  
+             alert("في ميزان حسناتك " )
+
+       
+                    }
+             
+                  
+              
+              
+          },1000)
+        
+                    }
+             
+                  
+              
+              
+          },1000)
+        
+                    }
+             
+                  
+              
+              
+          },1000)
+                    }
+             
+                  
+              
+              
+          },1000)
+       
+        
+          
+                
+        
+                    
+             
+            
+      
+              
+              
+          
+          
+          
+        
+   
+          
+       
+            
+        }
+        
+        
+        
+    </script>
+    
+    
+</body>
+</html>
